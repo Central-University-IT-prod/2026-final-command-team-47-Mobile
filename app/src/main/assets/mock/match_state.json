@@ -1,0 +1,1 @@
+{"id":"mock-match-123","player1Id":"mock-user-123","player2Id":"mock-opponent","status":"IN_PROGRESS","currentTurn":"mock-user-123","moves":[],"result":null,"startedAt":"2026-03-17T00:00:00Z","finishedAt":null,"createdAt":"2026-03-17T00:00:00Z","elementalCells":[],"ruleMode":null,"boardElements":{},"modifiers":[]}

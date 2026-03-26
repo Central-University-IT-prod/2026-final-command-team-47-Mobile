@@ -1,0 +1,7 @@
+[
+  {"id":"c1","name":"Тестовая карта 1","rarity":"COMMON","topPower":5,"rightPower":5,"bottomPower":5,"leftPower":5,"artworkUrl":null},
+  {"id":"c2","name":"Тестовая карта 2","rarity":"RARE","topPower":7,"rightPower":3,"bottomPower":6,"leftPower":4,"artworkUrl":null},
+  {"id":"c3","name":"Тестовая карта 3","rarity":"RARE","topPower":6,"rightPower":6,"bottomPower":4,"leftPower":4,"artworkUrl":null},
+  {"id":"c4","name":"Тестовая карта 4","rarity":"EPIC","topPower":8,"rightPower":4,"bottomPower":5,"leftPower":7,"artworkUrl":null},
+  {"id":"c5","name":"Тестовая карта 5","rarity":"EPIC","topPower":9,"rightPower":3,"bottomPower":6,"leftPower":6,"artworkUrl":null}
+]

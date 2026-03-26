@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Production network security config.
+  Cleartext HTTP is NOT permitted in release builds.
+  Backend must be accessed over HTTPS.
+  For cleartext during development, see src/debug/res/xml/network_security_config.xml.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+</network-security-config>

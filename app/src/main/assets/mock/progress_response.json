@@ -1,0 +1,16 @@
+{
+  "userId": "mock-user-123",
+  "username": "ТестовыйИгрок",
+  "avatarUrl": "https://i.pravatar.cc/150?img=3",
+  "rankTitle": "Серебро",
+  "rating": 1250,
+  "wins": 28,
+  "losses": 14,
+  "winRate": 0.67,
+  "totalCards": 35,
+  "coins": 1500,
+  "matchesPlayed": 42,
+  "level": 5,
+  "experience": 750,
+  "updatedAt": "2026-03-17T00:00:00Z"
+}
